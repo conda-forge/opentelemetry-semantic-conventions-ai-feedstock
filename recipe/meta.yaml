@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-semantic-conventions-ai" %}
-{% set version = "0.5.2" %}
+{% set version = "0.64.2" %}
 {% set upstream_version = "0.62.1" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://github.com/traceloop/openllmetry/archive/refs/tags/v{{ upstream_version }}.tar.gz
-  sha256: dee2e822666df74e84b9e41080b0e9f6702b892a8723d6ae981a22bc4ef8b271
+  url: https://github.com/traceloop/openllmetry/archive/refs/tags/v{{ upstream_version }}.zip
+  sha256: be4f07144e2392bb20654a0e418d8cba9bdd93d0ba1e5dfef9e4b85daedf6faf
 
 build:
   noarch: python
